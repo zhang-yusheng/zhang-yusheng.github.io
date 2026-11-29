@@ -73,12 +73,14 @@
 -   访谈
     -   [1988-10 张雨生节目自述](./talks/1988-10-xx-self-introduction/1988-10-xx-self-introduction.md)
     -   [198x 张雨生来自 30 年前的 vlog](./talks/198x-xx-xx-vlog-with-friends/198x-xx-xx-vlog-with-friends.md)
+    -   [1993-01-22 飞碟巨星耀亚洲：谈秋天的感受](./talks/1993-01-22-fdjxyyz.md)
     -   [1994-09-19 午夜琴声谈《卡拉OK台北我》创作](talks/1994-09-19-wyqs.md)
     -   [1994 黎明柔采访张雨生](./talks/1994-xx-xx-lmr.md)
     -   [1995 台北真寂寞](./talks/1995-xx-xx-lonely-taibei/1995-xx-xx-lonely-taibe.md)
     -   [1997 张雨生的独白 爱在淡水](./talks/1997-09-xx-monologue-love-for-tamsui/1997-09-xx-monologue-love-for-tamsui.md)
 -   综艺
     -   [1993-08-24 综艺万话筒](./shows/1993-08-24-zywht.md)
+    -   [1993-10-30 周末摄影棚](./shows/1993-10-30-zmsyp.md)
     -   [1994-01-26 综艺万花筒](./shows/1994-01-26-zywhj.md)
     -   [1994-09-10 龙兄虎弟音乐教室](shows/1994-09-10-lxhdyyjs.md)
     -   [1994-09-25 超级星期天](./shows/1994-09-25-cjxqt.md)
@@ -92,6 +94,8 @@
     -   [1989-05-21 台湾第二届热门音乐大赛](./performances/1989-05-21-rmyyds.md)
     -   [1990-04 亲密家园晚会 孙中山纪念馆](./performances/1990-04-xx-szsjng.md)
     -   [1990-05-12 第三届热门流行音乐大赛](./performances/1990-05-12-rmlxds.md)
+    -   [1992-08-15 巴塞罗那奥运凯旋庆祝晚会](./performances/1992-08-15-bslnaykx.md)
+    -   [1992-09-05 第二届沈阳国际秧歌节开幕式晚会](./performances/1992-09-05-sygyj.md)
     -   [1992 奥林匹克风晚会](./performances/1992-xx-xx-alpkfwh.md)
     -   [1992 奥运希望之光文艺晚会](./performances/1992-xx-xx-ayxwzgwywh.md)
     -   [1992 大学城第九届全国大专创作歌谣总决赛](./performances/1992-xx-xx-dxc.md)

@@ -67,6 +67,8 @@
 -   6 月 9 日，【文章】[浴火见证](./articles/1992-06-09-witness-in-flames/1992-06-09-witness-in-flames.md)
 -   6 月 16 日，【书信】[「爱」不在最美的时刻说，那要在什么时候出口呢？](./letters/1992-06-16-say-love/1992-06-16-say-love.md)
 -   7 月 26 日，【书信】[严肃呆板的我写不出好情书](./letters/1992-07-26-i-can-not-craft-a-heartfelt-love-letter/1992-07-26-i-can-not-craft-a-heartfelt-love-letter.md)
+-   8 月 15 日，【演出】[巴塞罗那奥运凯旋庆祝晚会](./performances/1992-08-15-bslnaykx.md)
+-   9 月 5 日，【演出】[第二届沈阳国际秧歌节开幕式晚会](./performances/1992-09-05-sygyj.md)
 -   9 月 11 日，【书信】[未来是什么](./letters/1992-09-11-what-is-future/1992-09-11-what-is-future.md)
 -   12 月，【专辑】[大海](./albums/1992-12-xx-dh/1992-12-xx-dh.md)
 -   日期待考，【演出】[1992 奥林匹克风晚会](./performances/1992-xx-xx-alpkfwh.md)
@@ -77,9 +79,11 @@
 
 -   1 月 1 日，【演出】[飞向未来演唱会](./performances/1993-01-01-fxwl.md)
 -   1 月 1 日，【书信】[归去来兮](./letters/1993-01-01-homeward-bound/1993-01-01-homeward-bound.md)
+-   1 月 22 日，【访谈】[飞碟巨星耀亚洲：谈秋天的感受](./talks/1993-01-22-fdjxyyz.md)
 -   5 月 10 日，【文章】[从淡水小镇走出来](./articles/1993-05-10-emerging-from-little-town-of-tamsui/1993-05-10-emerging-from-little-town-of-tamsui.md)
 -   8 月 24 日，【综艺】[综艺万花筒](./shows/1993-08-24-zywht.md)
 -   8 月 24 日，【专辑】[一天到晚游泳的鱼](./albums/1993-08-24-ytdwyydy/1993-08-24-ytdwyydy.md)
+-   10 月 30 日，【综艺】[周末摄影棚，演唱《是否真的爱我》](./shows/1993-10-30-zmsyp.md)
 -   11 月 23 日，【文章】[名人看电视](./articles/1993-11-23-celebrities-watching-tv.md)
 
 ## 1994
